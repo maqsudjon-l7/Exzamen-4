@@ -889,3 +889,37 @@
     min-height: 550px;
 }
 
+
+
+.gray{
+    background-color:#6D698C;
+    padding: 50px;
+}
+.footer{
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.oxir{
+    display: flex;
+    gap: 40px;
+    font-size: 14px;
+    color: #ABA8C5;
+}
+.oxirr{
+    display: flex;
+    align-items: center;
+    font-size: 24px;
+    text-align: center;
+    gap: 20px;
+    
+}
+.social-icon1{
+    padding-top: 10px;
+    border-radius: 12px;
+    border: 2px solid #E1DEFC;
+    width: 45px;
+    height: 45px;
+}
